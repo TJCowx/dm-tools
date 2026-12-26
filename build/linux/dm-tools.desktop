@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=dm-tools
+Exec=dm-tools
+Icon=dm-tools
+Categories=Development;
+Terminal=false
+Keywords=wails
+Version=1.0
+StartupNotify=false
